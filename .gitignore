@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# Certificates (never commit private keys)
+certs/ca.key
+certs/server.key
+certs/*.csr
+certs/*.srl
+
+# Client keys (user-specific, never commit)
+~/.secure-messaging/keys/
+
+# Logs
+logs/*.log
+
+# Database
+*.db
+*.sqlite
+
+# Coverage
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
